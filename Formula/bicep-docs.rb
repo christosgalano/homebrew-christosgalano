@@ -5,21 +5,21 @@
 class BicepDocs < Formula
   desc "Command-line tool to generate documentation for Bicep templates"
   homepage "https://github.com/christosgalano/bicep-docs"
-  version "1.6.1"
+  version "1.6.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/christosgalano/bicep-docs/releases/download/v1.6.1/bicep-docs_darwin_amd64.tar.gz"
-      sha256 "a6dc056803af09100695c7e3ea112e32006f77bc24d0bb4c14e949fb453d232f"
+      url "https://github.com/christosgalano/bicep-docs/releases/download/v1.6.2/bicep-docs_darwin_amd64.tar.gz"
+      sha256 "354524f6b64201880880d7924dfe59fe8b4762812a075d4333c1ee8e553ec95a"
 
       def install
         bin.install "bicep-docs"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/christosgalano/bicep-docs/releases/download/v1.6.1/bicep-docs_darwin_arm64.tar.gz"
-      sha256 "52ada6207f3e7b273cd0f768cb6226e6386cf6971a7120a3322d12ca1e5742ee"
+      url "https://github.com/christosgalano/bicep-docs/releases/download/v1.6.2/bicep-docs_darwin_arm64.tar.gz"
+      sha256 "7798fc76a29d51b0cc522f386b72b2da98949a6a5b3a87b20ebb41224310671b"
 
       def install
         bin.install "bicep-docs"
@@ -29,22 +29,22 @@ class BicepDocs < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/christosgalano/bicep-docs/releases/download/v1.6.1/bicep-docs_linux_amd64.tar.gz"
-      sha256 "45cde8c090bd29e2b609b02b84b0339a36d50e4bc3a353b7668f20252e2556e3"
+      url "https://github.com/christosgalano/bicep-docs/releases/download/v1.6.2/bicep-docs_linux_amd64.tar.gz"
+      sha256 "c0e8f77e76efa496bc3530b3825ae1862e711b55bf7f80b48b155a711bdd7055"
       def install
         bin.install "bicep-docs"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/christosgalano/bicep-docs/releases/download/v1.6.1/bicep-docs_linux_arm.tar.gz"
-      sha256 "bc838538a8789676ef7103e89595f25816ad590f04f9fd16a8146c460147b0d9"
+      url "https://github.com/christosgalano/bicep-docs/releases/download/v1.6.2/bicep-docs_linux_arm.tar.gz"
+      sha256 "d13baae4c6e30a9a5ee59d5b89a80d8475719828f8a9b87be613ce2faacb36a6"
       def install
         bin.install "bicep-docs"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/christosgalano/bicep-docs/releases/download/v1.6.1/bicep-docs_linux_arm64.tar.gz"
-      sha256 "71f10d57b54987f4381b65b640d757212d86cadcc7602509ca98784b4da2b8b4"
+      url "https://github.com/christosgalano/bicep-docs/releases/download/v1.6.2/bicep-docs_linux_arm64.tar.gz"
+      sha256 "15faff79e280743b97c28ed7a228dec3e9c382d3fdb4ccf76c798ed07238b866"
       def install
         bin.install "bicep-docs"
       end
